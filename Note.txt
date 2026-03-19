@@ -1,0 +1,10 @@
+Completed algorithum :
+
+Classification:
+1. DecisionTreeClassifier - Done
+2. K-Nearest Neighbours - Done
+3. Logistic Regression
+
+Regration:
+1. Linear Regression ==> 1. Simple Linear Regression. - Done 2. Multiple Linear Regression.
+2. K Mean
